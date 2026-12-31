@@ -68,7 +68,7 @@ local function setBoost(on)
 	end)
 end
 
--- ===== HE THONG KEY =====
+local API = "https://meomeo.qh89245.workers.dev"
 local API = "https://THAY-LINK-WORKER-CUA-BAN.workers.dev"
 local KEY_FILE = "meomeo_key.txt"
 local Http = game:GetService("HttpService")
